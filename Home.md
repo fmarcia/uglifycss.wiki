@@ -1,1 +1,1 @@
-Welcome to the UglifyCSS wiki!
+Welcome!
